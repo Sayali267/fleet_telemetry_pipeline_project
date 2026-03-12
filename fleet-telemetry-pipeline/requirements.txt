@@ -1,0 +1,10 @@
+kafka-python==2.0.2
+pyspark==3.5.0
+apache-airflow==2.8.1
+boto3==1.34.0
+trino==0.327.0
+bokeh==3.3.4
+pandas==2.1.4
+numpy==1.26.3
+jupyter==1.0.0
+python-dotenv==1.0.0
